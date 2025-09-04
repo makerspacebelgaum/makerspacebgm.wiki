@@ -7,5 +7,7 @@ Welcome to the Makerspace Belgaum documentation hub.
 - 👉 [[Membership Guidelines]]
 - 👉 [[Code of Conduct]]
 - 👉 [[Contribution Guidelines]]
+- 👉 [[Makerspace Belgaum – Event Guidelines]]
+
 
 If you spot anything to improve, please see [[Contribution Guidelines]].
