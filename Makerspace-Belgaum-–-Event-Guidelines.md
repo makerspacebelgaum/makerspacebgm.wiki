@@ -1,5 +1,3 @@
-# Makerspace Belgaum – Event Guidelines
-
 Makerspace Belgaum is a **community-driven initiative** established to promote innovation, creativity, and collaboration in the fields of **STEAM (Science, Technology, Engineering, Arts, and Mathematics)**.  
 It provides inspiring spaces and facilities that can be used for talks, workshops, screenings, and other knowledge-sharing activities.
 
