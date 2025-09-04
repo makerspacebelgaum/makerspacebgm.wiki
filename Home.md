@@ -9,6 +9,3 @@ Welcome to the Makerspace Belgaum documentation hub.
 - 👉 [[Contribution Guidelines]]
 
 If you spot anything to improve, please see [[Contribution Guidelines]].
-
-
-If you spot anything to improve, please see our [Contribution Guidelines](./Contribution-Guidelines).
