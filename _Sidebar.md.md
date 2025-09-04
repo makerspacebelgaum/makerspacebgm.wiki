@@ -7,6 +7,8 @@
   - [[Membership Guidelines]]
 - **Community**
   - [[Code of Conduct]]
+  - [[Makerspace Belgaum – Event Guidelines]]
+
 - **Contributing**
   - [[Contribution Guidelines]]
 
